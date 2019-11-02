@@ -2,11 +2,12 @@
 
 *https://guides.github.com/features/mastering-markdown/*
 
-======================================================================================================================
+=========================================================
 ## About bootup
 
 *https://electronics.stackexchange.com/questions/224156/how-does-a-microcontroller-boot-and-startup-step-by-step*
 
+=========================================================
 ## About Docker
 # Use Docker
 
@@ -31,4 +32,5 @@ This is the shell command we would like to execute in container. Should be place
 
 ### Install docker ( Docker CE )
 https://docs.docker.com/v17.09/engine/installation/linux/docker-ce/ubuntu/
-======================================================================================================================
+
+==========================================================================
