@@ -1,4 +1,4 @@
-# Compile to different platforms
+# Compile for different platforms
 
 
 ## Compile to STM32 ARM microcontroller
